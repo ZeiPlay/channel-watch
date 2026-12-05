@@ -290,22 +290,6 @@
     "limit": 5
    }
   },
-  "clay.history": {
-   "fetched_at": "2026-12-05T07:58:17.899507+00:00",
-   "feed": {
-    "title": "Clay History",
-    "videos": [
-     {
-      "id": "7712984595721030918",
-      "title": "Видео без подписи",
-      "published": "2026-11-27T22:39:39+00:00",
-      "url": "https://www.tiktok.com/@clay.history/video/7712984595721030918",
-      "views": 331
-     }
-    ],
-    "limit": 5
-   }
-  },
   "milachka2220": {
    "fetched_at": "2026-12-05T07:58:17.899507+00:00",
    "feed": {
