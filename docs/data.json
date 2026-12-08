@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:36:42.718347+00:00",
+ "generated_at": "2026-12-08T13:36:58.183612+00:00",
  "settings": {
   "silence_days": 2,
   "dormant_days": 7
@@ -886,7 +886,7 @@
    "posts_7d": 7,
    "posts_30d": 15,
    "last_views": 806,
-   "views_7d": 3028126,
+   "views_7d": 3029266,
    "views_partial": false,
    "history": [
     0,
@@ -1125,6 +1125,57 @@
     0
    ],
    "status": "silent",
+   "message": ""
+  },
+  {
+   "key": "youtube:volkerchannel8462",
+   "platform": "youtube",
+   "name": "corsarads",
+   "handle": "@volkerchannel8462",
+   "url": "https://www.youtube.com/channel/UCy85xgaTbULFoTTsTDhAU_w",
+   "silence_days": 2,
+   "last_post": "2026-11-30T11:55:01+00:00",
+   "last_title": "#funny #reels #вирусное #memes #shortsfeed",
+   "last_url": "https://www.youtube.com/shorts/ue1For8PuLA",
+   "days_since": 8.07,
+   "posts_7d": 0,
+   "posts_30d": 5,
+   "last_views": 1048,
+   "views_7d": 0,
+   "views_partial": false,
+   "history": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": "dormant",
    "message": ""
   }
  ]
