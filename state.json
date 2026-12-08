@@ -12,7 +12,8 @@
   "@kak_govoritsya": "UCWccD9v6w1FqCUX9q2nVQWw",
   "@vicheeb": "UC3MlExCu_WxFHkAz2mxTAhA",
   "@memvdurke": "UCBtWZTA7dcrS3i8vPb8kx1g",
-  "@krugvmeme": "UCORb23xJwZBbp-7_3B4gmqA"
+  "@krugvmeme": "UCORb23xJwZBbp-7_3B4gmqA",
+  "@VolkerChannel": "UC_PQ0t_aeqQJmUtAnsmoNRQ"
  },
  "alerted": {
   "instagram:pleukhin_danil": {
@@ -97,6 +98,10 @@
   },
   "youtube:krugvmeme": {
    "last_post": "2026-12-01T20:45:37+00:00",
+   "level": 1
+  },
+  "youtube:volkerchannel": {
+   "last_post": "2026-12-05T08:26:52+00:00",
    "level": 1
   }
  },
