@@ -10,7 +10,8 @@
   "@MrYogurt_YT": "UC3qxRaQFMmaEeLTeZEK1Jfw",
   "@byrmaldaaaass1537": "UCwCQlN2nprVO965mx8ws8UQ",
   "@kak_govoritsya": "UCWccD9v6w1FqCUX9q2nVQWw",
-  "@vicheeb": "UC3MlExCu_WxFHkAz2mxTAhA"
+  "@vicheeb": "UC3MlExCu_WxFHkAz2mxTAhA",
+  "@memvdurke": "UCBtWZTA7dcrS3i8vPb8kx1g"
  },
  "alerted": {
   "instagram:pleukhin_danil": {
@@ -87,6 +88,10 @@
   },
   "tiktok:signal.dead": {
    "last_post": "2026-12-05T17:49:05+00:00",
+   "level": 1
+  },
+  "youtube:memvdurke": {
+   "last_post": "2026-12-01T20:49:08+00:00",
    "level": 1
   }
  },
